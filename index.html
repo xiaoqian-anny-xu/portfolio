@@ -21,9 +21,8 @@
         <div class="wrap">
             <a class="name" href="index.html">Xiaoqian Xu</a>
             <nav aria-label="Main">
-                <a href="#digital">Marketing</a>
-                <a href="#strategy">Strategy</a>
-                <a href="#story">Stories</a>
+                <a href="#work">Work</a>
+                <a href="https://www.linkedin.com/in/xiaoqian-xu/" target="_blank" rel="noopener">LinkedIn</a>
             </nav>
         </div>
     </header>
@@ -291,19 +290,6 @@
             tiles.forEach((tile) => { tile.hidden = type !== 'all' && tile.dataset.type !== type; });
             if (work.getBoundingClientRect().top < 0) work.scrollIntoView();
         }));
-
-        // Menu links (#digital, #strategy, #story): choose that filter and go to the work section
-        function openFromMenu() {
-            const button = [...filters].find((b) => '#' + b.dataset.filter === location.hash);
-            if (!button) return;
-            button.click();
-            work.scrollIntoView();
-        }
-        window.addEventListener('hashchange', openFromMenu);
-        document.querySelectorAll('.site-header nav a').forEach((link) => link.addEventListener('click', () => {
-            if (link.hash === location.hash) openFromMenu(); // same link clicked again
-        }));
-        openFromMenu();
 
         // "Read more" buttons: open the pop-up with the full text of that tile
         const dialog = document.getElementById('details');

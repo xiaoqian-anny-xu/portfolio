@@ -135,9 +135,8 @@ dialog::backdrop { background: rgba(36, 16, 58, .65); }
 }
 @media (max-width: 700px) {
     .site-header .wrap { padding: 6px 8px 6px 6px; gap: 0 2px; }
-    .site-header .name { padding: 0 10px; font-size: 16px; }
-    .site-header nav { font-size: 14px; }
-    .site-header nav a { padding: 0 5px; }
+    .site-header .name { padding: 0 16px; font-size: 16px; }
+    .site-header nav a { padding: 0 10px; }
     .hero .wrap { grid-template-columns: minmax(0, 1fr); }
     .hero p { font-size: 17px; }
     .bento > * { grid-column: 1 / -1; --h: 62vw; }
