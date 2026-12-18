@@ -4,237 +4,332 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Xiaoqian's Portfolio</title>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: {
-                        sans: ['Poppins', 'sans-serif'],
-                    },
-                },
-            },
-        }
-    </script>
+    <meta name="description" content="Portfolio of Xiaoqian Xu, a communications and marketing professional: digital marketing, creative strategy, and interactive and storytelling projects.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="css/site.css" rel="stylesheet">
 </head>
-<body class="font-sans font-normal">
-    <!-- Hero Section -->
-    <section class="bg-purple-600 text-white py-20">
-        <div class="container mx-auto max-w-7xl px-4">
-            <div class="flex flex-col md:flex-row items-center justify-center">
-                <div class="md:w-1/2 mb-10 md:mb-0 md:pr-8 md:text-right">
-                    <h1 class="text-6xl font-bold mb-4 text-yellow-300">Hi, I'm Xiaoqian!</h1>
-                    <p class="text-lg mb-4">I'm a communications and marketing professional with nearly two years of experience in content creation, marketing asset management, and event organisation. My passion for drawing and DIY projects adds a creative touch to my work.</p>
-                    <div class="mb-4">
-                        <a href="https://www.linkedin.com/in/xiaoqian-xu/" target="_blank" class="inline-block bg-yellow-300 hover:bg-purple-800 text-gray-800 hover:text-white font-bold py-2 px-4 rounded transition duration-300">
-                            Connect on LinkedIn
-                        </a>
-                    </div>
-                    <p class="text-lg font-bold">Check out my work below!</p>
-                </div>
-                <div class="md:w-1/2 md:pl-8">
-                    <img src="images\other\profile-fancy.png" alt="Xiaoqian's profile" class="rounded-lg w-full h-auto max-w-md mx-auto md:ml-0">
-                </div>
-            </div>
+<body>
+    <!-- Arrow icon, reused by every link below -->
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+        <symbol id="arrow" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+        <symbol id="cross" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    </svg>
+
+    <header class="site-header">
+        <div class="wrap">
+            <a class="name" href="index.html">Xiaoqian Xu</a>
+            <nav aria-label="Main">
+                <a href="#digital">Marketing</a>
+                <a href="#strategy">Strategy</a>
+                <a href="#story">Stories</a>
+            </nav>
         </div>
-    </section>
+    </header>
 
-    <!-- Digital Marketing Section -->
-    <section class="bg-purple-50 py-20">
-        <div class="container mx-auto max-w-7xl px-4">
-            <h2 class="text-5xl font-bold mb-16 text-center text-purple-600">Digital Marketing</h2>
-
-            <!-- Bosch Industry Solution -->
-            <div class="flex flex-col md:flex-row items-center justify-center mb-20">
-                <div class="md:w-1/2 md:pr-8 text-right">
-                    <img src="images\bosch\website.png" alt="Bosch Industry Solution page" class="rounded-lg shadow-lg w-full h-auto max-w-md ml-auto">
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="wrap">
+                <div class="hero-text">
+                    <h1>Hi, I'm Xiaoqian!</h1>
+                    <p>I'm a communications and marketing professional with nearly two years of experience in content creation, marketing asset management, and event organisation. My passion for drawing and DIY projects adds a creative touch to my work.</p>
+                    <a class="button" href="https://www.linkedin.com/in/xiaoqian-xu/" target="_blank" rel="noopener">Connect on LinkedIn <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
                 </div>
-                <div class="md:w-1/2 mb-10 md:mb-0 md:pl-8">
-                    <h3 class="text-2xl font-bold mb-2">Industry Solution Page</h3>
-                    <h4 class="text-xl text-gray-600 mb-4">Bosch | MarCom Intern</h4>
-                    <p class="text-gray-700 mb-4" style="margin-bottom: 15px;">During my MarCom internship at Bosch, I played a key role in developing the Banking Industry Solution webpage in collaboration with an external agency and various departments.
-                        </p>
-                    <p class="text-gray-700 mb-4" style="margin-bottom: 15px;">I was responsible for creating the webpage layout using Microsoft Word, where I structured the content, integrated images, composed metatext, and embedded relevant links. The images were sourced from internal SharePoint and stock image websites.
-                        </p>
-                    <p class="text-gray-700 mb-4" style="margin-bottom: 20px;">I curated the initial content from Bosch’s internal documents related to banking solutions, which I then refined based on the discussions with the MarCom, Sales, and Technical teams to ensure accuracy and alignment with our messaging. The final webpage was then created by the agency based on my layout and feedback.
-                        </p>
-                    <a href="https://www.boschsecurity.com/xc/en/industries/banking/" target="_blank" class="inline-block bg-yellow-300 hover:bg-purple-600 text-gray-800 hover:text-white font-bold py-2 px-4 rounded transition duration-300">
-                        View the page
-                    </a>
-                </div>
+                <img src="images/other/profile-studio.jpg" alt="Portrait of Xiaoqian" width="1200" height="1800">
             </div>
+        </section>
 
-            <!-- LinkedIn Posts -->
-            <div class="flex flex-col md:flex-row items-center justify-center mb-20">
-                <div class="md:w-1/2 md:pr-8 text-right">
-                    <div class="flex gap-4 max-w-md ml-auto">
-                        <img src="images/bosch/post1.png" alt="LinkedIn post 1" class="rounded-lg shadow-lg w-1/2 h-auto">
-                        <img src="images/bosch/post2.png" alt="LinkedIn post 2" class="rounded-lg shadow-lg w-1/2 h-auto">
+        <!-- Work Section. data-type on each tile links it to a filter button -->
+        <section class="work" id="work">
+            <div class="wrap">
+                <div class="bar">
+                    <h2>Work</h2>
+                    <div class="filters" role="group" aria-label="Filter by type of work">
+                        <button type="button" data-filter="all" aria-pressed="true">All work</button>
+                        <button type="button" data-filter="digital" aria-pressed="false">Digital marketing</button>
+                        <button type="button" data-filter="strategy" aria-pressed="false">Creative strategy</button>
+                        <button type="button" data-filter="story" aria-pressed="false">Interactive &amp; storytelling</button>
                     </div>
                 </div>
-                <div class="md:w-1/2 mb-10 md:mb-0 md:pl-8">
-                    <h3 class="text-2xl font-bold mb-2">LinkedIn Marketing Campaign</h3>
-                    <h4 class="text-xl text-gray-600 mb-4">Bosch | MarCom Intern</h4>
-                    <p class="text-gray-700" style="margin-bottom: 15px;">Using the Percolate content management system, I managed the creation and scheduling of LinkedIn posts in over eight language versions. I edited content, scheduled posts, targeted specific regions, and coordinated send-out times. Additionally, I maintained a social media calendar in Excel to organize tasks within the MarCom team.</p>
-                    <p class="text-gray-700" style="margin-bottom: 15px;">While the copy was often sourced from existing Bosch marketing materials, I occasionally adapted or created content when necessary. For different language versions, I collaborated with colleagues fluent in the local languages to ensure accuracy through proofreading.</p>
-                    <p class="text-gray-700">Images were typically sourced from Bosch’s internal media asset library, but I frequently edited them using Bosch's design tools or Canva to align with the content and theme.</p>
+
+                <div class="bento">
+                    <!-- ===== Digital marketing ===== -->
+
+                    <!-- Bosch Industry Solution -->
+                    <article class="tile w7 tall" data-type="digital">
+                        <div class="pics"><img src="images/bosch/website.png" alt="Bosch Banking Industry Solution page"></div>
+                        <div class="tile-body">
+                            <div class="tile-text">
+                                <h3>Industry solution page</h3>
+                                <p class="meta">Bosch, MarCom Intern</p>
+                                <p class="summary">Content, layout and metatext for the Banking Industry Solution webpage, shaped with the MarCom, Sales and Technical teams and an external agency.</p>
+                                <button class="more" type="button">Read more</button>
+                            </div>
+                            <a class="go" href="https://www.boschsecurity.com/xc/en/industries/banking/" target="_blank" rel="noopener" aria-label="View the page"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+                        </div>
+                        <div class="full" hidden>
+                            <p>During my MarCom internship at Bosch, I played a key role in developing the Banking Industry Solution webpage in collaboration with an external agency and various departments.</p>
+                            <p>I was responsible for creating the webpage layout using Microsoft Word, where I structured the content, integrated images, composed metatext, and embedded relevant links. The images were sourced from internal SharePoint and stock image websites.</p>
+                            <p>I curated the initial content from Bosch’s internal documents related to banking solutions, which I then refined based on the discussions with the MarCom, Sales, and Technical teams to ensure accuracy and alignment with our messaging. The final webpage was then created by the agency based on my layout and feedback.</p>
+                        </div>
+                    </article>
+
+                    <!-- LinkedIn Posts -->
+                    <article class="tile purple w5 tall" data-type="digital">
+                        <div class="pics">
+                            <img src="images/bosch/post1.png" alt="Bosch LinkedIn post about how-to videos">
+                            <img src="images/bosch/post2.png" alt="Bosch LinkedIn post about Building Integration System 5.0">
+                        </div>
+                        <div class="tile-body">
+                            <div class="tile-text">
+                                <h3>LinkedIn marketing campaign</h3>
+                                <p class="meta">Bosch, MarCom Intern</p>
+                                <p class="summary">Creating and scheduling LinkedIn posts in over eight language versions, with regional targeting and a shared social calendar.</p>
+                                <button class="more" type="button">Read more</button>
+                            </div>
+                        </div>
+                        <div class="full" hidden>
+                            <p>Using the Percolate content management system, I managed the creation and scheduling of LinkedIn posts in over eight language versions. I edited content, scheduled posts, targeted specific regions, and coordinated send-out times. Additionally, I maintained a social media calendar in Excel to organize tasks within the MarCom team.</p>
+                            <p>While the copy was often sourced from existing Bosch marketing materials, I occasionally adapted or created content when necessary. For different language versions, I collaborated with colleagues fluent in the local languages to ensure accuracy through proofreading.</p>
+                            <p>Images were typically sourced from Bosch’s internal media asset library, but I frequently edited them using Bosch's design tools or Canva to align with the content and theme.</p>
+                        </div>
+                    </article>
+
+                    <!-- Newsletters -->
+                    <article class="tile w5" data-type="digital">
+                        <div class="pics"><img src="images/bosch/newsletter.jpeg" alt="Bosch newsletter mockup" loading="lazy"></div>
+                        <div class="tile-body">
+                            <div class="tile-text">
+                                <h3>Newsletters</h3>
+                                <p class="meta">Bosch, MarCom Intern</p>
+                                <p class="summary">Over 30 newsletters in multiple languages for customers and internal stakeholders, built in Optimizely. Shown here as a mockup version.</p>
+                                <button class="more" type="button">Read more</button>
+                            </div>
+                        </div>
+                        <div class="full" hidden>
+                            <p>I created over 30 newsletters in multiple languages, tailored for both customers and internal stakeholders, using Optimizely.</p>
+                            <p>Each newsletter campaign began with setting up the recipient list and crafting the title. In the content editor, I then customized Bosch’s provided design templates by modifying or writing content, selecting or designing images, and adjusting the layout to fit the specific needs of each newsletter. Once the design was complete, I would send a test email to myself to ensure accuracy before submitting it for final proofreading by supervisors.</p>
+                            <p class="meta">The newsletter example shown here is a mockup version.</p>
+                        </div>
+                    </article>
+
+                    <!-- Kittenbot E-commerce -->
+                    <article class="tile w7" data-type="digital">
+                        <div class="pics"><img src="images/kittenbot/blog.png" alt="Kittenbot blog overview" loading="lazy"></div>
+                        <div class="tile-body">
+                            <div class="tile-text">
+                                <h3>E-commerce platform maintenance</h3>
+                                <p class="meta">Kittenbot, Digital Marketing Associate</p>
+                                <p class="summary">Product listings, blogs, SEO and customer orders for the Kittenbot online store.</p>
+                                <button class="more" type="button">Read more</button>
+                            </div>
+                            <a class="go" href="http://kittenbot.cc" target="_blank" rel="noopener" aria-label="Visit the platform"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+                        </div>
+                        <div class="full" hidden>
+                            <p>As a Digital Marketing Associate at Kittenbot, I managed and updated the eCommerce platform.</p>
+                            <p>My responsibilities included listing products for sale and updating them by uploading images and editing product information using HTML. I also created blogs featuring user manuals, use cases, and promotional activities, and optimized the SEO of the webpages. Additionally, I managed customer orders and coordinated with the logistics department to send invoices.</p>
+                        </div>
+                    </article>
+
+                    <!-- ===== Creative strategy (these two have their own project page) ===== -->
+
+                    <!-- Bol: Het Grote Speelgoedboek -->
+                    <article class="tile w6" data-type="strategy">
+                        <div class="pics"><img src="images/plusplusone/bol-strategy/slide-1.jpeg" alt="Insight slide from the Bol strategy deck" loading="lazy"></div>
+                        <div class="tile-body">
+                            <div class="tile-text">
+                                <h3>Bol: Het Grote Speelgoedboek</h3>
+                                <p class="meta">PlusPlusOne, Creative Marketing Workshop</p>
+                                <p class="summary">A creative strategy and presentation decks that let kids from all different backgrounds enjoy the Sinterklaas toy book.</p>
+                                <a class="more" href="projects/bol-creative-strategy.html">Read more</a>
+                            </div>
+                            <a class="go" href="projects/bol-creative-strategy.html" aria-label="Open the Bol project"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+                        </div>
+                    </article>
+
+                    <!-- OceanOutdoor -->
+                    <article class="tile w6" data-type="strategy">
+                        <div class="pics"><img src="images/plusplusone/ocean-strategy/slide-1.jpeg" alt="Insight slide from the OceanOutdoor strategy deck" loading="lazy"></div>
+                        <div class="tile-body">
+                            <div class="tile-text">
+                                <h3>Creative strategy for OceanOutdoor</h3>
+                                <p class="meta">PlusPlusOne, Creative Marketing Workshop</p>
+                                <p class="summary">Finding a subculture in Amsterdam and showing on digital screens what being an “Amsterdammer” means to them.</p>
+                                <a class="more" href="projects/ocean-creative-strategy.html">Read more</a>
+                            </div>
+                            <a class="go" href="projects/ocean-creative-strategy.html" aria-label="Open the OceanOutdoor project"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+                        </div>
+                    </article>
+
+                    <!-- ===== Interactive & storytelling ===== -->
+
+                    <!-- Master thesis -->
+                    <article class="tile purple w7" data-type="story">
+                        <div class="pics"><img src="images/thesis/game2.png" alt="Screen from the misinformation game" loading="lazy"></div>
+                        <div class="tile-body">
+                            <div class="tile-text">
+                                <h3>Using an inoculation game to tackle misinformation</h3>
+                                <p class="meta">Tilburg University, Master thesis</p>
+                                <p class="summary">A game I designed that teaches players to recognise five common misinformation techniques.</p>
+                                <button class="more" type="button">Read more</button>
+                            </div>
+                            <a class="go" href="https://tiltale.com/x/" target="_blank" rel="noopener" aria-label="Play the game"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+                        </div>
+                        <div class="full" hidden>
+                            <p>I conducted research to explore effective interventions for protecting people from misinformation. As part of this research, I designed a game that educates players on five common misinformation techniques. The game incorporates carefully crafted visuals, content, and mechanisms to enhance learning and resilience against misinformation.</p>
+                        </div>
+                    </article>
+
+                    <!-- Director of "Home is where we create together" -->
+                    <article class="tile w5" data-type="story">
+                        <div class="pics"><img class="center" src="images/plusplusone/ocean-production/directing.jpg" alt="Directing on the set of Home is where we create together" loading="lazy"></div>
+                        <div class="tile-body">
+                            <div class="tile-text">
+                                <h3>Home is where we create together</h3>
+                                <p class="meta">PlusPlusOne, Co-director</p>
+                                <p class="summary">Story concepts, storyboards and client presentations for a video made with art, wardrobe, casting, location and camera teams.</p>
+                                <button class="more" type="button">Read more</button>
+                            </div>
+                        </div>
+                        <div class="full" hidden>
+                            <p>I co-directed the video production by crafting story concepts and storyboards, discussing with art, wardrobe, casting, location, camera departments and the agency, and presented concepts to the client.</p>
+                        </div>
+                    </article>
+
+                    <!-- Adobe XD Interactive Story -->
+                    <article class="tile w4" data-type="story">
+                        <div class="pics"><img class="center" src="images/other/warmth.jpeg" alt="Scene from Woven Warmth" loading="lazy"></div>
+                        <div class="tile-body">
+                            <div class="tile-text">
+                                <h3>Woven Warmth</h3>
+                                <p class="meta">Tilburg University, Interactive Storytelling course</p>
+                                <p class="summary">An Adobe XD interactive story about how small acts can bring warmth to those in need.</p>
+                                <button class="more" type="button">Read more</button>
+                            </div>
+                            <a class="go" href="https://xd.adobe.com/view/113fc277-9c08-4869-8685-222053517ad1-446c/screen/5fe7bbc0-8f92-4714-a4de-f36b81d04bb6/" target="_blank" rel="noopener" aria-label="Play the story"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+                        </div>
+                        <div class="full" hidden>
+                            <p>My teammates and I created an interactive story using Adobe XD to deliver the message that even small acts can bring warmth to those in need. I contributed to developing the storyline and branching structure, created the story's visuals, and handled the editing within Adobe XD. The story was well-received and featured on the <a href="https://weblog.uvt.nl/newmediadesign/" target="_blank" rel="noopener">course blog</a>.</p>
+                        </div>
+                    </article>
+
+                    <!-- Comic Storyboard -->
+                    <article class="tile w4" data-type="story">
+                        <div class="pics"><img src="images/other/comic-2.jpeg" alt="Comic storyboard about the conversation earpod" loading="lazy"></div>
+                        <div class="tile-body">
+                            <div class="tile-text">
+                                <h3>Conversation earpod comic storyboard</h3>
+                                <p class="meta">Tilburg University, Responsible UX Design course</p>
+                                <p class="summary">Two comic storyboards about the awkward situations a futuristic conversation earpod might cause.</p>
+                                <button class="more" type="button">Read more</button>
+                            </div>
+                        </div>
+                        <div class="full" hidden>
+                            <p>My teammates and I conceptualized a conversation earpod designed to provide guidance during social interactions. We developed this concept to explore the potential negative impacts of such a product, aiming to learn how to create responsible and ethical designs.</p>
+                            <p>To illustrate these potential issues, I created two comic storyboards that depict awkward situations the product might cause.</p>
+                        </div>
+                    </article>
+
+                    <!-- Ripping Labels Video -->
+                    <article class="tile w4" data-type="story">
+                        <div class="pics"><img class="center" src="images/other/labels.jpeg" alt="Title image of Ripping Labels" loading="lazy"></div>
+                        <div class="tile-body">
+                            <div class="tile-text">
+                                <h3>Ripping Labels</h3>
+                                <p class="meta">My first video project, Co-director and editor</p>
+                                <p class="summary">A day in the life of a girl, made to challenge discrimination against the LGBTQ+ community in China.</p>
+                                <button class="more" type="button">Read more</button>
+                            </div>
+                            <a class="go" href="https://youtu.be/mr9MVN5TBxw" target="_blank" rel="noopener" aria-label="Watch Ripping Labels"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+                        </div>
+                        <div class="full" hidden>
+                            <p>To combat discrimination against the LGBTQ+ community in China, I co-directed and edited the video "Ripping Labels" with a group of friends. The video depicts a day in the life of a girl, conveying the message that if we strip away the negative labels placed on the LGBTQ+ community, we see that we are all just human. The project calls for greater care, respect, and love for one another.</p>
+                        </div>
+                    </article>
                 </div>
             </div>
-
-            <!-- Newsletters -->
-            <div class="flex flex-col md:flex-row items-center justify-center mb-20">
-                <div class="md:w-1/2 md:pr-8 text-right">
-                    <img src="images\bosch\newsletter.jpeg" alt="Newsletters" class="rounded-lg shadow-lg w-full h-auto max-w-md ml-auto object-cover">
-                </div>
-                <div class="md:w-1/2 mb-10 md:mb-0 md:pl-8">
-                    <h3 class="text-2xl font-bold mb-2">Newsletters</h3>
-                    <h4 class="text-xl text-gray-600 mb-4">Bosch | MarCom Intern</h4>
-                    <p class="text-gray-700" style="margin-bottom: 15px;">I created over 30 newsletters in multiple languages, tailored for both customers and internal stakeholders, using Optimizely.</p>
-                    <p class="text-gray-700" style="margin-bottom: 15px;">Each newsletter campaign began with setting up the recipient list and crafting the title. In the content editor, I then customized Bosch’s provided design templates by modifying or writing content, selecting or designing images, and adjusting the layout to fit the specific needs of each newsletter. Once the design was complete, I would send a test email to myself to ensure accuracy before submitting it for final proofreading by supervisors.</p>
-                    <p class="text-gray-400"><span style="color: #9333ea;">*</span>The newsletter example showed here is a mockup version.</p>
-                </div>
-            </div>
-
-            <!-- Kittenbot E-commerce -->
-            <div class="flex flex-col md:flex-row items-center justify-center mb-20">
-                <div class="md:w-1/2 md:pr-8 text-right">
-                    <img src="images\kittenbot\blog.png" alt="E-Commerce Platform" class="rounded-lg shadow-lg w-full h-auto max-w-md ml-auto">
-                </div>
-                <div class="md:w-1/2 mb-10 md:mb-0 md:pl-8">
-                    <h3 class="text-2xl font-bold mb-2">E-Commerce Platform Maintenance</h3>
-                    <h4 class="text-xl text-gray-600 mb-4">Kittenbot | Digital Marketing Associate</h4>
-                    <p class="text-gray-700 mb-4">As a Digital Marketing Associate at Kittenbot, I managed and updated the eCommerce platform.</p>
-                    <p class="text-gray-700 mb-4">My responsibilities included listing products for sale and updating them by uploading images and editing product information using HTML. I also created blogs featuring user manuals, use cases, and promotional activities, and optimized the SEO of the webpages. Additionally, I managed customer orders and coordinated with the logistics department to send invoices.</p>
-                    <a href="http://kittenbot.cc" target="_blank" class="inline-block bg-yellow-300 hover:bg-purple-600 text-gray-800 hover:text-white font-bold py-2 px-4 rounded transition duration-300">
-                        Visit the platform
-                    </a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Creative Strategy & Presentation Deck Section -->
-    <section class="bg-white py-20">
-        <div class="container mx-auto max-w-7xl px-4">
-            <h2 class="text-5xl font-bold mb-16 text-center text-purple-600">Creative Strategy & Presentation Deck</h2>
-
-            <!-- Bol: Het Grote Speelgoedboek -->
-            <div class="flex flex-col md:flex-row items-center justify-center mb-20">
-                <div class="md:w-1/2 md:pr-8 text-right">
-                    <img src="images/plusplusone/bol-strategy/slide-1.jpeg" alt="Bol: Het Grote Speelgoedboek" class="rounded-lg shadow-lg w-full h-auto max-w-md ml-auto">
-                </div>
-                <div class="md:w-1/2 mb-10 md:mb-0 md:pl-8">
-                    <h3 class="text-2xl font-bold mb-2">Creative strategy and presentation decks for Bol: Het Grote Speelgoedboek</h3>
-                    <h4 class="text-xl text-gray-600 mb-4">PlusPlusOne Creative Marketing Workshop</h4>
-                    <p class="text-gray-700 mb-4">To bring the Sinterklass toys book from Bol to another level, my team developed a creative strategy to let kids from all different backgrounds enjoy Het Grote Speelgoedboek. We presented our insights and strategy to Bol, receiving positive feedback, and I thoroughly enjoyed designing the presentation decks.</p>
-                    <p class="text-gray-700 mb-4">Check out the presentation decks for <a href="https://www.canva.com/design/DAF7X3t2U6I/VaRjRVUil-_VjnVg4jLFPg/view?utm_content=DAF7X3t2U6I&utm_campaign=designshare&utm_medium=link&utm_source=editor" target="_blank" style="color: #9333ea; text-decoration: underline;">strategy</a> and <a href="https://www.canva.com/design/DAF8nIV1F6g/gSTFMIrYBmkId4nBcsxDEw/view?utm_content=DAF8nIV1F6g&utm_campaign=designshare&utm_medium=link&utm_source=editor" target="_blank" style="color: #9333ea; text-decoration: underline;">ideation</a>.</p>
-                    <a href="projects/bol-creative-strategy.html" class="inline-block bg-yellow-300 hover:bg-purple-600 text-gray-800 hover:text-white font-bold py-2 px-4 rounded transition duration-300">
-                        Read More
-                    </a>
-                </div>
-            </div>
-
-            <!-- OceanOutdoor -->
-            <div class="flex flex-col md:flex-row items-center justify-center">
-                <div class="md:w-1/2 md:pr-8 text-right">
-                    <img src="images/plusplusone/ocean-strategy/slide-1.jpeg" alt="OceanOutdoor" class="rounded-lg shadow-lg w-full h-auto max-w-md ml-auto">
-                </div>
-                <div class="md:w-1/2 mb-10 md:mb-0 md:pl-8">
-                    <h3 class="text-2xl font-bold mb-2">Creative strategy for OceanOutdoor</h3>
-                    <h4 class="text-xl text-gray-600 mb-4">PlusPlusOne Creative Marketing Workshop</h4>
-                    <p class="text-gray-700 mb-4">Ocean Outdoor challenged us to identify a subculture in Amsterdam and visually capture and present their feelings and definition of what it means to be an "Amsterdammer" on digital screens.</p>
-                    <p class="text-gray-700 mb-4">Check out the presentation decks for <a href="https://www.canva.com/design/DAF_ai3ojlU/TWvsCfD9txVt_6LXVJ36bw/view?utm_content=DAF_ai3ojlU&utm_campaign=designshare&utm_medium=link&utm_source=editor" target="_blank" style="color: #9333ea; text-decoration: underline;">strategy</a> and <a href="https://www.canva.com/design/DAGAubYP-zw/wYtjnplrAsn-IEpKuN_NSg/view?utm_content=DAGAubYP-zw&utm_campaign=designshare&utm_medium=link&utm_source=editor" target="_blank" style="color: #9333ea; text-decoration: underline;">ideation</a>.</p>
-                    <a href="projects/ocean-creative-strategy.html" class="inline-block bg-yellow-300 hover:bg-purple-600 text-gray-800 hover:text-white font-bold py-2 px-4 rounded transition duration-300">
-                        Read More
-                    </a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Interactive & Storytelling Projects Section -->
-    <section class="bg-purple-50 py-20">
-        <div class="container mx-auto max-w-7xl px-4">
-            <h2 class="text-5xl font-bold mb-16 text-center text-purple-600">Interactive & Storytelling Projects</h2>
-
-            <!-- Director of "Home is where we create together" -->
-            <div class="flex flex-col md:flex-row items-center justify-center mb-20">
-                <div class="md:w-1/2 md:pr-8 text-right">
-                    <img src="images/plusplusone/ocean-production/directing.jpg" alt="Home is where we create together" class="rounded-lg shadow-lg w-full h-auto max-w-md ml-auto">
-                </div>
-                <div class="md:w-1/2 mb-10 md:mb-0 md:pl-8">
-                    <h3 class="text-2xl font-bold mb-2">Director of the video "Home is where we create together"</h3>
-                    <h4 class="text-xl text-gray-600 mb-4">PlusPlusOne Creative Marketing Workshop</h4>
-                    <p class="text-gray-700">I co-directed the video production by crafting story concepts and storyboards, discussing with art, wardrobe, casting, location, camera departments and the agency, and presented concepts to the client.</p>
-                </div>
-            </div>
-
-            <!-- Master thesis -->
-            <div class="flex flex-col md:flex-row items-center justify-center mb-20">
-                <div class="md:w-1/2 md:pr-8 text-right">
-                    <img src="images\thesis\game2.png" alt="Master thesis game" class="rounded-lg shadow-lg w-full h-auto max-w-md ml-auto">
-                </div>
-                <div class="md:w-1/2 mb-10 md:mb-0 md:pl-8">
-                    <h3 class="text-2xl font-bold mb-2">Master thesis: Using inoculation game to tackle misinformation</h3>
-                    <h4 class="text-xl text-gray-600 mb-4">Tilburg University | Master Thesis</h4>
-                    <p class="text-gray-700 mb-4">I conducted research to explore effective interventions for protecting people from misinformation. As part of this research, I designed a game that educates players on five common misinformation techniques. The game incorporates carefully crafted visuals, content, and mechanisms to enhance learning and resilience against misinformation.</p>
-                    <a href="https://tiltale.com/x/" target="_blank" class="inline-block bg-yellow-300 hover:bg-purple-600 text-gray-800 hover:text-white font-bold py-2 px-4 rounded transition duration-300">
-                        Play the Game
-                    </a>
-                </div>
-            </div>
-
-            <!-- Adobe XD Interactive Story -->
-            <div class="flex flex-col md:flex-row items-center justify-center mb-20">
-                <div class="md:w-1/2 md:pr-8 text-right">
-                    <img src="images/other/warmth.jpeg" alt="Woven Warmth" class="rounded-lg shadow-lg w-full h-auto max-w-md ml-auto">
-                </div>
-                <div class="md:w-1/2 mb-10 md:mb-0 md:pl-8">
-                    <h3 class="text-2xl font-bold mb-2">Adobe XD Interactive Story "Woven Warmth"</h3>
-                    <h4 class="text-xl text-gray-600 mb-4">Tilburg University | Interactive Storytelling Course</h4>
-                    <p class="text-gray-700 mb-4">My teammates and I created an interactive story using Adobe XD to deliver the message that even small acts can bring warmth to those in need. I contributed to developing the storyline and branching structure, created the story's visuals, and handled the editing within Adobe XD. The story was well-received and featured on the <a href="https://weblog.uvt.nl/newmediadesign/" target="_blank" style="color: #9333ea; text-decoration: underline;">course blog</a>.</p>
-                    <a href="https://xd.adobe.com/view/113fc277-9c08-4869-8685-222053517ad1-446c/screen/5fe7bbc0-8f92-4714-a4de-f36b81d04bb6/" target="_blank" class="inline-block bg-yellow-300 hover:bg-purple-600 text-gray-800 hover:text-white font-bold py-2 px-4 rounded transition duration-300">
-                        Play the Game
-                    </a>
-                </div>
-            </div>
-
-            <!-- Comic Storyboard -->
-            <div class="flex flex-col md:flex-row items-center justify-center mb-20">
-                <div class="md:w-1/2 md:pr-8 text-right">
-                    <img src="images/other/comic-2.jpeg" alt="Comic Storyboard" class="rounded-lg shadow-lg w-full h-auto max-w-md ml-auto">
-                </div>
-                <div class="md:w-1/2 mb-10 md:mb-0 md:pl-8">
-                    <h3 class="text-2xl font-bold mb-2">Comic Storyboard of the Futuristic Problematic Creation Conversation Earpod</h3>
-                    <h4 class="text-xl text-gray-600 mb-4">Tilburg University | Responsible UX Design Course</h4>
-                    <p class="text-gray-700" style="margin-bottom: 15px;">My teammates and I conceptualized a conversation earpod designed to provide guidance during social interactions. We developed this concept to explore the potential negative impacts of such a product, aiming to learn how to create responsible and ethical designs.</p>
-                    <p class="text-gray-700">To illustrate these potential issues, I created two comic storyboards that depict awkward situations the product might cause.</p>
-                </div>
-            </div>
-
-            <!-- Ripping Labels Video -->
-            <div class="flex flex-col md:flex-row items-center justify-center">
-                <div class="md:w-1/2 md:pr-8 text-right">
-                    <img src="images/other/labels.jpeg" alt="Ripping Labels" class="rounded-lg shadow-lg w-full h-auto max-w-md ml-auto">
-                </div>
-                <div class="md:w-1/2 mb-10 md:mb-0 md:pl-8">
-                    <h3 class="text-2xl font-bold mb-2">Director of the video "Ripping Labels"</h3>
-                    <h4 class="text-xl text-gray-600 mb-4">My first video project</h4>
-                    <p class="text-gray-700 mb-4">To combat discrimination against the LGBTQ+ community in China, I co-directed and edited the video "Ripping Labels" with a group of friends. The video depicts a day in the life of a girl, conveying the message that if we strip away the negative labels placed on the LGBTQ+ community, we see that we are all just human. The project calls for greater care, respect, and love for one another.</p>
-                    <a href="https://youtu.be/mr9MVN5TBxw" target="_blank" class="inline-block bg-yellow-300 hover:bg-purple-600 text-gray-800 hover:text-white font-bold py-2 px-4 rounded transition duration-300">
-                        Watch "Ripping Labels"
-                    </a>
-                </div>
-            </div>
-        </div>
-    </section>
+        </section>
+    </main>
 
     <!-- Footer -->
-    <footer class="bg-purple-600 text-white py-8">
-        <div class="container mx-auto max-w-7xl px-4 text-center">
-            <p>&copy; 2024 Xiaoqian's Portfolio. All rights reserved.</p>
+    <footer class="site-footer">
+        <div class="wrap">
+            <div class="connect">
+                <h2>Let's connect.</h2>
+                <a class="button yellow" href="https://www.linkedin.com/in/xiaoqian-xu/" target="_blank" rel="noopener">Connect on LinkedIn <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+            </div>
+            <p class="copyright">&copy; 2024 Xiaoqian's Portfolio. All rights reserved.</p>
         </div>
     </footer>
+
+    <!-- "Read more" pop-up, filled from the tile that was clicked -->
+    <dialog id="details" aria-labelledby="details-title">
+        <div class="sheet">
+            <div class="sheet-head">
+                <div>
+                    <h2 id="details-title"></h2>
+                    <p class="meta"></p>
+                </div>
+                <button class="close" type="button" aria-label="Close"><svg class="icon" aria-hidden="true"><use href="#cross"/></svg></button>
+            </div>
+            <div class="sheet-pics"></div>
+            <div class="sheet-text"></div>
+        </div>
+    </dialog>
+
+    <script>
+        // Filter buttons: show only the tiles of the chosen type
+        const work = document.getElementById('work');
+        const filters = document.querySelectorAll('.filters button');
+        const tiles = document.querySelectorAll('.tile');
+
+        filters.forEach((button) => button.addEventListener('click', () => {
+            const type = button.dataset.filter;
+            filters.forEach((b) => b.setAttribute('aria-pressed', b === button));
+            tiles.forEach((tile) => { tile.hidden = type !== 'all' && tile.dataset.type !== type; });
+            if (work.getBoundingClientRect().top < 0) work.scrollIntoView();
+        }));
+
+        // Menu links (#digital, #strategy, #story): choose that filter and go to the work section
+        function openFromMenu() {
+            const button = [...filters].find((b) => '#' + b.dataset.filter === location.hash);
+            if (!button) return;
+            button.click();
+            work.scrollIntoView();
+        }
+        window.addEventListener('hashchange', openFromMenu);
+        document.querySelectorAll('.site-header nav a').forEach((link) => link.addEventListener('click', () => {
+            if (link.hash === location.hash) openFromMenu(); // same link clicked again
+        }));
+        openFromMenu();
+
+        // "Read more" buttons: open the pop-up with the full text of that tile
+        const dialog = document.getElementById('details');
+
+        document.querySelectorAll('button.more').forEach((button) => button.addEventListener('click', () => {
+            const tile = button.closest('.tile');
+            const link = tile.querySelector('.go');
+            const text = dialog.querySelector('.sheet-text');
+
+            dialog.querySelector('h2').textContent = tile.querySelector('h3').textContent;
+            dialog.querySelector('.meta').textContent = tile.querySelector('.meta').textContent;
+            dialog.querySelector('.sheet-pics').replaceChildren(...[...tile.querySelectorAll('.pics img')].map((img) => img.cloneNode()));
+            text.replaceChildren(...[...tile.querySelector('.full').children].map((p) => p.cloneNode(true)));
+            if (link) {
+                const copy = link.cloneNode(true);
+                copy.className = 'button';
+                copy.prepend(link.getAttribute('aria-label') + ' ');
+                copy.removeAttribute('aria-label');
+                text.append(copy);
+            }
+            dialog.showModal();
+            dialog.scrollTop = 0;
+        }));
+
+        dialog.querySelector('.close').addEventListener('click', () => dialog.close());
+        dialog.addEventListener('click', (event) => { if (event.target === dialog) dialog.close(); });
+    </script>
 </body>
 </html>
